@@ -6,11 +6,27 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		54774F802FFC37000008EE53 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 54ECFD622EACCE65001C0E76 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 54ECFD692EACCE65001C0E76;
+			remoteInfo = PickRandom;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		54774F7C2FFC37000008EE53 /* PickRandomTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PickRandomTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		54ECFD6A2EACCE65001C0E76 /* PickRandom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PickRandom.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		54774F7D2FFC37000008EE53 /* PickRandomTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PickRandomTests;
+			sourceTree = "<group>";
+		};
 		54ECFD6C2EACCE65001C0E76 /* PickRandom */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = PickRandom;
@@ -19,6 +35,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		54774F792FFC37000008EE53 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		54ECFD672EACCE65001C0E76 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				54ECFD6C2EACCE65001C0E76 /* PickRandom */,
+				54774F7D2FFC37000008EE53 /* PickRandomTests */,
 				54ECFD6B2EACCE65001C0E76 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				54ECFD6A2EACCE65001C0E76 /* PickRandom.app */,
+				54774F7C2FFC37000008EE53 /* PickRandomTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +73,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		54774F7B2FFC37000008EE53 /* PickRandomTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 54774F842FFC37000008EE53 /* Build configuration list for PBXNativeTarget "PickRandomTests" */;
+			buildPhases = (
+				54774F782FFC37000008EE53 /* Sources */,
+				54774F792FFC37000008EE53 /* Frameworks */,
+				54774F7A2FFC37000008EE53 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				54774F812FFC37000008EE53 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				54774F7D2FFC37000008EE53 /* PickRandomTests */,
+			);
+			name = PickRandomTests;
+			packageProductDependencies = (
+			);
+			productName = PickRandomTests;
+			productReference = 54774F7C2FFC37000008EE53 /* PickRandomTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		54ECFD692EACCE65001C0E76 /* PickRandom */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 54ECFD752EACCE66001C0E76 /* Build configuration list for PBXNativeTarget "PickRandom" */;
@@ -77,9 +125,13 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1640;
+				LastSwiftUpdateCheck = 2650;
 				LastUpgradeCheck = 1640;
 				TargetAttributes = {
+					54774F7B2FFC37000008EE53 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 54ECFD692EACCE65001C0E76;
+					};
 					54ECFD692EACCE65001C0E76 = {
 						CreatedOnToolsVersion = 16.4;
 					};
@@ -100,11 +152,19 @@
 			projectRoot = "";
 			targets = (
 				54ECFD692EACCE65001C0E76 /* PickRandom */,
+				54774F7B2FFC37000008EE53 /* PickRandomTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		54774F7A2FFC37000008EE53 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		54ECFD682EACCE65001C0E76 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +175,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		54774F782FFC37000008EE53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		54ECFD662EACCE65001C0E76 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +191,59 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		54774F812FFC37000008EE53 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 54ECFD692EACCE65001C0E76 /* PickRandom */;
+			targetProxy = 54774F802FFC37000008EE53 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		54774F822FFC37000008EE53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2H9NXMPXSU;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = name.alimov.PickRandomTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PickRandom.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PickRandom";
+			};
+			name = Debug;
+		};
+		54774F832FFC37000008EE53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2H9NXMPXSU;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = name.alimov.PickRandomTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PickRandom.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PickRandom";
+			};
+			name = Release;
+		};
 		54ECFD732EACCE66001C0E76 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -309,6 +428,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		54774F842FFC37000008EE53 /* Build configuration list for PBXNativeTarget "PickRandomTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				54774F822FFC37000008EE53 /* Debug */,
+				54774F832FFC37000008EE53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		54ECFD652EACCE65001C0E76 /* Build configuration list for PBXProject "PickRandom" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
